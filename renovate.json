@@ -12,6 +12,18 @@
   },
   "packageRules": [
     {
+      "description": "Frontend updates (npm/yarn) in their own branches and MRs, including lock file maintenance",
+      "matchManagers": ["npm"],
+      "additionalBranchPrefix": "frontend-",
+      "commitMessageSuffix": "(frontend)"
+    },
+    {
+      "description": "Backend updates (uv/pyproject) in their own branches and MRs, including lock file maintenance",
+      "matchManagers": ["pep621"],
+      "additionalBranchPrefix": "backend-",
+      "commitMessageSuffix": "(backend)"
+    },
+    {
       "description": "requires-python is ~=3.11.0: stay on the 3.11 image",
       "matchDatasources": ["docker"],
       "matchPackageNames": ["python"],
