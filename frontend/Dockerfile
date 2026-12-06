@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a AS prebuild
+FROM node:22-alpine@sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694 AS prebuild
 WORKDIR /app/frontend
 
 # Install packages
@@ -55,7 +55,7 @@ COPY --chown=nginx:nginx --from=prodbuild /app/frontend/dist/adh6/browser/ /usr/
 USER nginx
 
 
-FROM node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a AS dev
+FROM node:22-alpine@sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694 AS dev
 
 # Create a non-root user for Node.js
 RUN addgroup -g 1001 -S nodeuser && \
