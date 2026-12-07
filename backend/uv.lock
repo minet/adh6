@@ -97,7 +97,7 @@ requires-dist = [
     { name = "pyasn1", specifier = "<0.6.6" },
     { name = "pydantic", specifier = ">=2.12.5" },
     { name = "pydantic-settings", specifier = ">=2.13.1" },
-    { name = "pysnmp", specifier = "==7.1.33" },
+    { name = "pysnmp", specifier = "==7.1.35" },
     { name = "pytest-asyncio", specifier = ">=0.23.8" },
     { name = "python-dateutil" },
     { name = "rpds-py", specifier = "<2026.9.2" },
@@ -1182,14 +1182,14 @@ wheels = [
 
 [[package]]
 name = "pysnmp"
-version = "7.1.33"
+version = "7.1.35"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyasn1" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/bf/87/fd716527e6f0822d978c9b2bd4f4435f2a2320089938b8051c3fd72898c4/pysnmp-7.1.33.tar.gz", hash = "sha256:bce415342dac9021823c7f98325989e03868f239e899776cd31e380900d32ea5", size = 270715, upload-time = "2026-11-16T01:17:02.22Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b4/6b/67853a484a42210033d7521fb8580c69373efac61d4f7f37cdbfd7f1556c/pysnmp-7.1.35.tar.gz", hash = "sha256:e45beab8c1951ca60863d55cafc7ecb40efbfdbbf196b30d4ac483d20fac490e", size = 271090, upload-time = "2026-12-05T07:23:27.783Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6d/60/ca62c932c986fa36b9006202d808d8b6ef9b8b47d98abccafb1c0eb04527/pysnmp-7.1.33-py3-none-any.whl", hash = "sha256:26f94496c4445cb728213964c13150552e7cc1702307cb49341e8fe88dfc4165", size = 357563, upload-time = "2026-11-16T01:17:00.785Z" },
+    { url = "https://files.pythonhosted.org/packages/69/b6/3b25fcd438a66607bb2899d48a6a9aa958c599cf5a08b7e4a5ae2ce4a2f3/pysnmp-7.1.35-py3-none-any.whl", hash = "sha256:b84aa607e213d8d8ee063bad76c4083939072135a67b3d60c50b3be31b92af30", size = 357919, upload-time = "2026-12-05T07:23:26.512Z" },
 ]
 
 [[package]]
