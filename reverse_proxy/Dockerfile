@@ -1,4 +1,4 @@
-FROM alpine:3.24.4 AS certs
+FROM alpine:3.25.0 AS certs
 RUN apk add --no-cache --update openssl
 
 # Make TLS self-signed certificate
@@ -6,7 +6,7 @@ RUN openssl genrsa -out /tmp/adh6.key 2048 \
   && openssl req -new -key /tmp/adh6.key -out /tmp/adh6.csr -subj "/C=FR/ST=Essonne/O=MiNET/CN=reverse_proxy" \
   && openssl x509 -req -days 365 -in /tmp/adh6.csr -signkey /tmp/adh6.key -out /tmp/adh6.crt
 
-FROM nginx:1.31.9 AS with_certs
+FROM nginx:1.31.10 AS with_certs
 
 COPY --from=certs /tmp/adh6.crt /etc/ssl/certs/
 COPY --from=certs /tmp/adh6.key /etc/ssl/private/
