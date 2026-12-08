@@ -144,33 +144,13 @@
     "@angular-devkit/core" "21.2.32"
     rxjs "7.8.2"
 
-"@angular-devkit/architect@>= 0.2100.0 < 0.2200.0":
-  version "0.2102.30"
-  resolved "https://registry.yarnpkg.com/@angular-devkit/architect/-/architect-0.2102.30.tgz#30befaf75eda219cec55e31eee96d0711512b3fe"
-  integrity sha512-5JsBnI2LQG0h8C1Bp/li2wUrYDhRBEWn2+nGwdI+QhqggZKNASaERPlr1JqaFClwQtRLdLat39ubf99++65erw==
-  dependencies:
-    "@angular-devkit/core" "21.2.30"
-    rxjs "7.8.2"
-
-"@angular-devkit/architect@>=0.2000.0 <0.2300.0":
+"@angular-devkit/architect@>= 0.2200.0 < 0.2300.0", "@angular-devkit/architect@>=0.2000.0 <0.2300.0":
   version "0.2203.0"
   resolved "https://registry.yarnpkg.com/@angular-devkit/architect/-/architect-0.2203.0.tgz#34df6a9827abf431264800687fb4a6c7fe2faa31"
   integrity sha512-pnLupy97/gcfxjSanEDSmK6W+SUlGxdpehbR/kl6PWsHyIOQI9gDwMDNv79jHw1JRyF0QGd+oYrg55l16BKDuw==
   dependencies:
     "@angular-devkit/core" "22.3.0"
     rxjs "7.8.2"
-
-"@angular-devkit/core@21.2.30", "@angular-devkit/core@>= 21.0.0 < 22.0.0":
-  version "21.2.30"
-  resolved "https://registry.yarnpkg.com/@angular-devkit/core/-/core-21.2.30.tgz#5435f21df9246da943e91207c5cae4d3350a300f"
-  integrity sha512-vr74ouL0RPIhQmT4ATLq0OmPpYHPezKb+ZZJ7kpw03hBOI/k1+yxvLr7GaKwSFZPqRsi51zk/4yN7E3m3QukCA==
-  dependencies:
-    ajv "8.18.0"
-    ajv-formats "3.0.1"
-    jsonc-parser "3.3.1"
-    picomatch "4.0.4"
-    rxjs "7.8.2"
-    source-map "0.7.6"
 
 "@angular-devkit/core@21.2.32":
   version "21.2.32"
@@ -184,7 +164,7 @@
     rxjs "7.8.2"
     source-map "0.7.6"
 
-"@angular-devkit/core@22.3.0", "@angular-devkit/core@^20.0.0 || ^21.0.0 || ^22.0.0":
+"@angular-devkit/core@22.3.0", "@angular-devkit/core@>= 22.0.0 < 23.0.0", "@angular-devkit/core@^20.0.0 || ^21.0.0 || ^22.0.0":
   version "22.3.0"
   resolved "https://registry.yarnpkg.com/@angular-devkit/core/-/core-22.3.0.tgz#15fb6c95cccf37e945829414b31418c4d980b34d"
   integrity sha512-6/qXIYkzxO7KXxSD6FSuD8rfCKsMvXPhB9hpWFTtLvacuFtyWMazqnEqUZuFz2oK1qanvcvNkmbZO+6WVzqLJA==
@@ -207,7 +187,7 @@
     ora "9.3.0"
     rxjs "7.8.2"
 
-"@angular-devkit/schematics@22.3.0", "@angular-devkit/schematics@^20.0.0 || ^21.0.0 || ^22.0.0":
+"@angular-devkit/schematics@22.3.0", "@angular-devkit/schematics@>= 22.0.0 < 23.0.0", "@angular-devkit/schematics@^20.0.0 || ^21.0.0 || ^22.0.0":
   version "22.3.0"
   resolved "https://registry.yarnpkg.com/@angular-devkit/schematics/-/schematics-22.3.0.tgz#aafda06ec4aa7b5fd82f3723d7f7458589e68bfb"
   integrity sha512-+g8v7Kh6GMirUslVz1cumWkVMJ22Zr0Id1SkE6DOK3fsvqi8WeyTXe+Lh/m365lrBsPjBES+FAjjroZFvpmz+A==
@@ -218,76 +198,65 @@
     ora "10.0.0"
     rxjs "7.8.2"
 
-"@angular-devkit/schematics@>= 21.0.0 < 22.0.0":
-  version "21.2.30"
-  resolved "https://registry.yarnpkg.com/@angular-devkit/schematics/-/schematics-21.2.30.tgz#ec907071c6d769e07e87d8465c619373d20e2d9d"
-  integrity sha512-VYsgyYLR2NZ6SZME48u5I08EXvobw2CZtDnqpbbelPRS/bRbnWQHx0ZnsC+4IbQP8/+gCYK9m42jL7jgUU0OcQ==
+"@angular-eslint/builder@22.8.0":
+  version "22.8.0"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/builder/-/builder-22.8.0.tgz#798a96be673f6644293756a3b88198b28102618e"
+  integrity sha512-A6DocmcoqdVwWDeSQ3h/qdj/v2lly2Yu4l0ccC2J46JR93k89bdHaj8DwM1pel7KyGyOYPnNw95iwr7T4GEUSA==
   dependencies:
-    "@angular-devkit/core" "21.2.30"
-    jsonc-parser "3.3.1"
-    magic-string "0.30.21"
-    ora "9.3.0"
-    rxjs "7.8.2"
+    "@angular-devkit/architect" ">= 0.2200.0 < 0.2300.0"
+    "@angular-devkit/core" ">= 22.0.0 < 23.0.0"
 
-"@angular-eslint/builder@21.4.0":
-  version "21.4.0"
-  resolved "https://registry.yarnpkg.com/@angular-eslint/builder/-/builder-21.4.0.tgz#56eb8f44b46555c0d27c17156fe311d206bb13de"
-  integrity sha512-3kgGmrVaCYbLtDjC8g4BmMBbdz4thsOB8/NYly8JtXM8EuDZEk5Pz6VTRpJR02ARprwayraTTmhyvq6OGBlQ9w==
+"@angular-eslint/bundled-angular-compiler@22.8.0":
+  version "22.8.0"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/bundled-angular-compiler/-/bundled-angular-compiler-22.8.0.tgz#28fcaf1a8e0f15e534d99bb38dc31405146cc52d"
+  integrity sha512-2L6Lw5D8YbgH6wzfnLA+tctPO9vHPBbSaQwIJvIRKZZyECOwZNigY4O852T5OJjzma6YeQemBzyzI8vJuE5DwA==
+
+"@angular-eslint/eslint-plugin-template@22.8.0":
+  version "22.8.0"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/eslint-plugin-template/-/eslint-plugin-template-22.8.0.tgz#dbf02f04b1fd60deab68b050d9c273cb307bcbb6"
+  integrity sha512-1ksCx0c90wFyJF5wizxlZNYIJbDye7B5+3hYBq6HdiLbV7fijlETm9fs8fNX6ZsJ5oBG7JHiUqqSP03t4amhlw==
   dependencies:
-    "@angular-devkit/architect" ">= 0.2100.0 < 0.2200.0"
-    "@angular-devkit/core" ">= 21.0.0 < 22.0.0"
-
-"@angular-eslint/bundled-angular-compiler@21.4.0":
-  version "21.4.0"
-  resolved "https://registry.yarnpkg.com/@angular-eslint/bundled-angular-compiler/-/bundled-angular-compiler-21.4.0.tgz#15a86e7110d4aebee47c0326b9d3d5e96010759c"
-  integrity sha512-/3H4BPbQ1BHJkkrUsfusZtmHc+qiFWBBZ9UDPWah4xZMjflexOK9U4GYeH7nMjcuyqFnIlMMeJJNwNLGt/hmdg==
-
-"@angular-eslint/eslint-plugin-template@21.4.0":
-  version "21.4.0"
-  resolved "https://registry.yarnpkg.com/@angular-eslint/eslint-plugin-template/-/eslint-plugin-template-21.4.0.tgz#e1f02d9b31a94b2d4cfee497e5472becc389785c"
-  integrity sha512-sJEHx2WYnvOgPpzP1eHnUdRS06zgKmRxbiIR0JiCcaSen5iv1HlsMieXy//FS9TtNW+abHOy4UtDuGuSPflPFA==
-  dependencies:
-    "@angular-eslint/bundled-angular-compiler" "21.4.0"
-    "@angular-eslint/utils" "21.4.0"
+    "@angular-eslint/bundled-angular-compiler" "22.8.0"
+    "@angular-eslint/utils" "22.8.0"
     aria-query "5.3.2"
     axobject-query "4.1.0"
 
-"@angular-eslint/eslint-plugin@21.4.0":
-  version "21.4.0"
-  resolved "https://registry.yarnpkg.com/@angular-eslint/eslint-plugin/-/eslint-plugin-21.4.0.tgz#012abaaf163ffbf0a06fac66e4914b80ca68c77b"
-  integrity sha512-mow2DMj+xBvGl5t7jzC34R8YfbHbaGNyCNFzpovtl9qc0JbuqLyg6htmt8xb05f8ZjATOr4nz0ESt6HV4c51hw==
+"@angular-eslint/eslint-plugin@22.8.0":
+  version "22.8.0"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/eslint-plugin/-/eslint-plugin-22.8.0.tgz#b2643c58fd73eab5d094c350e71368c7db8669e0"
+  integrity sha512-KAyqA0OHfUBnDOUpya1lWmi/35iNG3bn6Of8kQ3Aingy+opRkyTIK8sfXAZg6H0devD4+n/3amtX1z6IrhXBqQ==
   dependencies:
-    "@angular-eslint/bundled-angular-compiler" "21.4.0"
-    "@angular-eslint/utils" "21.4.0"
+    "@angular-eslint/bundled-angular-compiler" "22.8.0"
+    "@angular-eslint/utils" "22.8.0"
     ts-api-utils "^2.1.0"
 
-"@angular-eslint/schematics@21.4.0":
-  version "21.4.0"
-  resolved "https://registry.yarnpkg.com/@angular-eslint/schematics/-/schematics-21.4.0.tgz#b3ea62021fadcaddcfcc8e84c9a719f383f5628c"
-  integrity sha512-crD6Hfxs7x5bN9FCqTZI7uVSiGvprfCS3MCPOpyIQl87bRr/9aNhnicJ3ROUHv+2A713BgPHIgiCII/bxzrfPw==
+"@angular-eslint/schematics@22.8.0":
+  version "22.8.0"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/schematics/-/schematics-22.8.0.tgz#cb5717e93a47eb919add8eb0c91dab33bcd3a6a8"
+  integrity sha512-XIP3qgWO7MGGs1sIeLDCALxlmoZCexE8q7nhTsjsiw7Du5jKWf7iCrMi+FEuvaZvfxvw0LzpVIiPY91wh0RZOQ==
   dependencies:
-    "@angular-devkit/core" ">= 21.0.0 < 22.0.0"
-    "@angular-devkit/schematics" ">= 21.0.0 < 22.0.0"
-    "@angular-eslint/eslint-plugin" "21.4.0"
-    "@angular-eslint/eslint-plugin-template" "21.4.0"
-    ignore "7.0.5"
-    semver "7.7.4"
+    "@angular-devkit/core" ">= 22.0.0 < 23.0.0"
+    "@angular-devkit/schematics" ">= 22.0.0 < 23.0.0"
+    "@angular-eslint/eslint-plugin" "22.8.0"
+    "@angular-eslint/eslint-plugin-template" "22.8.0"
+    ignore "7.0.14"
+    semver "7.8.6"
     strip-json-comments "3.1.1"
 
-"@angular-eslint/template-parser@21.4.0":
-  version "21.4.0"
-  resolved "https://registry.yarnpkg.com/@angular-eslint/template-parser/-/template-parser-21.4.0.tgz#7f675df2a75469d995aead856ea709b5cc2e6ccd"
-  integrity sha512-BaUSLSyS+43fzDoJkTMkGqNdCXq3fGnUZsfXTmrlZPJf5AYFbgAlAPGZXDJyoNWw43fux+DafdlrlKcYUSgSIw==
+"@angular-eslint/template-parser@22.8.0":
+  version "22.8.0"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/template-parser/-/template-parser-22.8.0.tgz#adbb01ef109cebb833f756cc34bac7c079b22998"
+  integrity sha512-kiH1eWsrsOybZEPi0Mt9qbu9uZlFDczmdvZLxO3w/e4MUcIA1mYkAWLjd/3cVXkeMG5bjUQx0GIYiboAJ4t9Ng==
   dependencies:
-    "@angular-eslint/bundled-angular-compiler" "21.4.0"
+    "@angular-eslint/bundled-angular-compiler" "22.8.0"
     eslint-scope "9.1.2"
 
-"@angular-eslint/utils@21.4.0":
-  version "21.4.0"
-  resolved "https://registry.yarnpkg.com/@angular-eslint/utils/-/utils-21.4.0.tgz#8c052d99bdc3644a457d5d715501ca1f53b119cb"
-  integrity sha512-7pi+Ga7QmdH5Ig/diau6fR5L4yubgKr9TOjdCg7OeuE/zo0O3osTCNT6JOodzS/iQM1kSCJFDoIBKFeUOttiNw==
+"@angular-eslint/utils@22.8.0":
+  version "22.8.0"
+  resolved "https://registry.yarnpkg.com/@angular-eslint/utils/-/utils-22.8.0.tgz#0fd2a9d9786b45886e349df46a83f2b6f011fce7"
+  integrity sha512-FNpRUt1BhBA+OWtMMiSM+0dspPS5leZpCME7q4+PWdnnttGTp79d3NBvili+NWqqfBIf/+EXvCRmO1gO0GdMDg==
   dependencies:
-    "@angular-eslint/bundled-angular-compiler" "21.4.0"
+    "@angular-eslint/bundled-angular-compiler" "22.8.0"
 
 "@angular/build@^21.2.30":
   version "21.2.32"
@@ -896,10 +865,10 @@
   resolved "https://registry.yarnpkg.com/@eslint-community/regexpp/-/regexpp-4.12.4.tgz#b1717296e3e9814785ada3e3b0e431ac67253af3"
   integrity sha512-1qH3WeISXHFS8P3QI0lntHlMrlfTh1OarxlRbPNDEkSCqoyXC3apBE7MDyRKOL8HpuW48aQtff30wvEFww/4ww==
 
-"@eslint/config-array@^0.23.6":
-  version "0.23.6"
-  resolved "https://registry.yarnpkg.com/@eslint/config-array/-/config-array-0.23.6.tgz#cf69071fd9dc0950e90c352e2716fa8a26e631a4"
-  integrity sha512-WrTH7nioI9QPY4NZGnsywmecswJdgeq4BCM76qok9VgjTO29ZgUzUvcuJLVPYVQM4uDbaPBU0M33R9DIxI8X3w==
+"@eslint/config-array@^0.23.7":
+  version "0.23.7"
+  resolved "https://registry.yarnpkg.com/@eslint/config-array/-/config-array-0.23.7.tgz#f34166bf1132532938e7dec769878857a92baf67"
+  integrity sha512-Ix1tmZjA7/OmE7ROAfORe83hVnqlDzLpZVHFjHQt5mvLm1U03qMexpaxKqFIL362QV32SoPaZqmKQr3tdqFY2w==
   dependencies:
     "@eslint/object-schema" "^3.0.5"
     debug "^4.3.1"
@@ -2023,15 +1992,10 @@
   resolved "https://registry.yarnpkg.com/@types/esrecurse/-/esrecurse-4.3.1.tgz#6f636af962fbe6191b830bd676ba5986926bccec"
   integrity sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw==
 
-"@types/estree@^1.0.11":
+"@types/estree@^1.0.11", "@types/estree@^1.0.6", "@types/estree@^1.0.8":
   version "1.0.11"
   resolved "https://registry.yarnpkg.com/@types/estree/-/estree-1.0.11.tgz#34689679c1d4868100519b746d3f9d21d4a6954b"
   integrity sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==
-
-"@types/estree@^1.0.6", "@types/estree@^1.0.8":
-  version "1.0.10"
-  resolved "https://registry.yarnpkg.com/@types/estree/-/estree-1.0.10.tgz#8a4a266065af8c2fcf5983153cd97c11b313d0c6"
-  integrity sha512-lTyOMnOcmRBzdCv6/4zUZCrEhV0xrqQiUZBZtVcbmLHBXKLnN8q89v/wKRF/Q0HbwVsqbIG3o5HDoFl9sduM+g==
 
 "@types/json-schema@^7.0.15":
   version "7.0.15"
@@ -2045,29 +2009,29 @@
   dependencies:
     undici-types "~8.9.0"
 
-"@typescript-eslint/eslint-plugin@8.74.0":
-  version "8.74.0"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/eslint-plugin/-/eslint-plugin-8.74.0.tgz#153c657b8c6b844986a25f7a7814c4a983f1512b"
-  integrity sha512-z3KXk1+Vm+d82ZRplOoC89ho4Rf1da5ju6sx8//92GnN532U62DGPjECXkkVqtYzIv0zoJlpO39SX2Z9tk6LVw==
+"@typescript-eslint/eslint-plugin@8.75.0":
+  version "8.75.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/eslint-plugin/-/eslint-plugin-8.75.0.tgz#7045ff4a17879d96700ba4c24e26ceb29447ba4f"
+  integrity sha512-v5P+L8ewNJEfnuJ7wxiSeBGsMc+iExY2nqAk5Yc57VPWBtZTh6PpNvnUlZ+KqqeWGPKjOe6S+aHkZVePCzrA/Q==
   dependencies:
     "@eslint-community/regexpp" "^4.12.2"
-    "@typescript-eslint/scope-manager" "8.74.0"
-    "@typescript-eslint/type-utils" "8.74.0"
-    "@typescript-eslint/utils" "8.74.0"
-    "@typescript-eslint/visitor-keys" "8.74.0"
+    "@typescript-eslint/scope-manager" "8.75.0"
+    "@typescript-eslint/type-utils" "8.75.0"
+    "@typescript-eslint/utils" "8.75.0"
+    "@typescript-eslint/visitor-keys" "8.75.0"
     ignore "^7.0.5"
     natural-compare "^1.4.0"
     ts-api-utils "^2.5.0"
 
-"@typescript-eslint/parser@8.74.0":
-  version "8.74.0"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/parser/-/parser-8.74.0.tgz#9e6f795443f596585acc289ad0846366e69fa1d6"
-  integrity sha512-ecr8AYdig7avVkxaHdQvxHnIJ/mOyliO4Gv/uWF8q69vBew/z3sexqBwHUZX5Vql+Ns0w4sH6gBLkICGbOvJkA==
+"@typescript-eslint/parser@8.75.0":
+  version "8.75.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/parser/-/parser-8.75.0.tgz#ad7f5f23b776bdd91288f4527d38f2619155481b"
+  integrity sha512-mhMAw99nJSrdPR+UWSy7UDvBGpfMGE9hPujCEY1vmYKj4QHos5numYOkRn+5qRmHyKX5LVjBtHVNZZNU+rmHJQ==
   dependencies:
-    "@typescript-eslint/scope-manager" "8.74.0"
-    "@typescript-eslint/types" "8.74.0"
-    "@typescript-eslint/typescript-estree" "8.74.0"
-    "@typescript-eslint/visitor-keys" "8.74.0"
+    "@typescript-eslint/scope-manager" "8.75.0"
+    "@typescript-eslint/types" "8.75.0"
+    "@typescript-eslint/typescript-estree" "8.75.0"
+    "@typescript-eslint/visitor-keys" "8.75.0"
     debug "^4.4.3"
 
 "@typescript-eslint/project-service@8.73.0":
@@ -2079,13 +2043,13 @@
     "@typescript-eslint/types" "^8.73.0"
     debug "^4.4.3"
 
-"@typescript-eslint/project-service@8.74.0":
-  version "8.74.0"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/project-service/-/project-service-8.74.0.tgz#cc8aa21c94f2c43040a50b750f4bb0c698d6f814"
-  integrity sha512-z/mymuE+JlEeSFIv3Mo70EvgG1Zz74Hl0IDfExfXutARAP834bt+MppTD7mVAwmZO0GdxdOAi0jbTam749eH6g==
+"@typescript-eslint/project-service@8.75.0":
+  version "8.75.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/project-service/-/project-service-8.75.0.tgz#e328a468f40f0e6fecb6ba3ea009d3d55ae3b377"
+  integrity sha512-3D9zcinMobQCS9X/hdSJORXEgdzG57172peZak1I3bJiHQaZqBFyhDWdf+oUUcnOtytrL/vCZGUqGF40QsfEIQ==
   dependencies:
-    "@typescript-eslint/tsconfig-utils" "^8.74.0"
-    "@typescript-eslint/types" "^8.74.0"
+    "@typescript-eslint/tsconfig-utils" "^8.75.0"
+    "@typescript-eslint/types" "^8.75.0"
     debug "^4.4.3"
 
 "@typescript-eslint/scope-manager@8.73.0":
@@ -2096,32 +2060,32 @@
     "@typescript-eslint/types" "8.73.0"
     "@typescript-eslint/visitor-keys" "8.73.0"
 
-"@typescript-eslint/scope-manager@8.74.0":
-  version "8.74.0"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/scope-manager/-/scope-manager-8.74.0.tgz#bcda0d13d06d9e97e2c431062c8919c3e8ad61c5"
-  integrity sha512-kpOdpu4CpWN5U38ox3f727DwWRBtUAVhyUJtqTBYe5gf2wYoxac7PgKP14txrxN7ICVtcjlLdzjqfRgpSnDKvQ==
+"@typescript-eslint/scope-manager@8.75.0":
+  version "8.75.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/scope-manager/-/scope-manager-8.75.0.tgz#34d36ba4b96ff3428d524ea29caa3c91795c87df"
+  integrity sha512-c3F79eSLeoPUA1fHaazW9yaGGWms685tI776J97YYaQhcf+k5FggeOeQdc8TAkXixsSOMSbwFkCzCG21Dc/xeg==
   dependencies:
-    "@typescript-eslint/types" "8.74.0"
-    "@typescript-eslint/visitor-keys" "8.74.0"
+    "@typescript-eslint/types" "8.75.0"
+    "@typescript-eslint/visitor-keys" "8.75.0"
 
 "@typescript-eslint/tsconfig-utils@8.73.0", "@typescript-eslint/tsconfig-utils@^8.73.0":
   version "8.73.0"
   resolved "https://registry.yarnpkg.com/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.73.0.tgz#72e40e4c694064b5e9c660fb839fdb7e9e26a266"
   integrity sha512-lmtCFOfYaJfpqZywGuXi4FpNtE+NQ+YLe3T0K9rtEDcW8ZuGWvfI++pj8r05sYMI8vWT2CYK4rWyedmD6Rp4og==
 
-"@typescript-eslint/tsconfig-utils@8.74.0", "@typescript-eslint/tsconfig-utils@^8.74.0":
-  version "8.74.0"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.74.0.tgz#bba10080a0068d0a9113cb13debb9c24451a36e4"
-  integrity sha512-p07wAuaS6BjCYgOSXKJi4YhvTnAf7fiG37e9THcpnYaQEt2QiTTYZWKwUFNgeRiywiMudazhzgddAirZ0GgHtQ==
+"@typescript-eslint/tsconfig-utils@8.75.0", "@typescript-eslint/tsconfig-utils@^8.75.0":
+  version "8.75.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.75.0.tgz#e96c7d3bd898708923bc148bf8d0248a73724c34"
+  integrity sha512-e5qNxB9FM2WS11K68FG6wG8IOqu7chP+UF8a9iRE3qqUCn3xyJfTYtwV9UGkkjeYnIfRRhEKgAKLUuEJw/Wb5A==
 
-"@typescript-eslint/type-utils@8.74.0":
-  version "8.74.0"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/type-utils/-/type-utils-8.74.0.tgz#069f4f119c44e2228052333974ebfcbd5fb0475f"
-  integrity sha512-CV3Y3la8l3F9ANfxcfpgSSiQgJTe4IeLEoZV4O/gcW86Ugp8X6SKiQ0vm+QegXaRIbbDMokZZSF3A1CgiU/kPw==
+"@typescript-eslint/type-utils@8.75.0":
+  version "8.75.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/type-utils/-/type-utils-8.75.0.tgz#2cc2cd8fb42cddc48586e6957f8653327dc36a53"
+  integrity sha512-Btuk2h4MGSPwgwssHV7NNwhZMobMD6X37SMsIazKc83g4jDqocXsAlCaR0HZP/ro/pxsleEqpIUujWu7qZRnyQ==
   dependencies:
-    "@typescript-eslint/types" "8.74.0"
-    "@typescript-eslint/typescript-estree" "8.74.0"
-    "@typescript-eslint/utils" "8.74.0"
+    "@typescript-eslint/types" "8.75.0"
+    "@typescript-eslint/typescript-estree" "8.75.0"
+    "@typescript-eslint/utils" "8.75.0"
     debug "^4.4.3"
     ts-api-utils "^2.5.0"
 
@@ -2130,10 +2094,10 @@
   resolved "https://registry.yarnpkg.com/@typescript-eslint/types/-/types-8.73.0.tgz#785586de1325a973b24e4e762bcd0093b248a2a7"
   integrity sha512-O/1ytYzflF16QDKXx4/qOXg1IuZp+n7hr9t+S0nv7N/2Tl8rJiNCshztV1gcSUvHbPtoX3+zmNbtSAyVbzxVfw==
 
-"@typescript-eslint/types@8.74.0", "@typescript-eslint/types@^8.74.0":
-  version "8.74.0"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/types/-/types-8.74.0.tgz#db010a2b419d9a57717eda8d97eafea0cad3ae97"
-  integrity sha512-MpnMrJCVNpP1iVL8NiHkQZgQqIMBH5ewDGUPBh1pqQXwFtMFjsl1M03QcYPXmv6stCKEiF0PN7CGbU1ZbXFzEA==
+"@typescript-eslint/types@8.75.0", "@typescript-eslint/types@^8.75.0":
+  version "8.75.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/types/-/types-8.75.0.tgz#2470bb0d809db2a7dd0d769dbddc7cf97a5feb54"
+  integrity sha512-bDZr54iF5Mv8+sgb4bMmR/mnEDW2MC8Ge0ZtCTWyHNOtNgYWrV4QzJsw6/pTXmpduX6TSKKExuX/ylh4rFIePg==
 
 "@typescript-eslint/typescript-estree@8.73.0":
   version "8.73.0"
@@ -2150,30 +2114,30 @@
     tinyglobby "^0.2.15"
     ts-api-utils "^2.5.0"
 
-"@typescript-eslint/typescript-estree@8.74.0":
-  version "8.74.0"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/typescript-estree/-/typescript-estree-8.74.0.tgz#8345c99473c8383feaeb2c201b91807cca2c093d"
-  integrity sha512-wL348k6l92DNG+kPP5rVpKwNBoz7a3xRZy3TPKc1uymQttd7u7gcMv3eENmcuh4CjC4mO3FTM0DYstFXMyDLuw==
+"@typescript-eslint/typescript-estree@8.75.0":
+  version "8.75.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/typescript-estree/-/typescript-estree-8.75.0.tgz#0af1ba46965bbedb99aca55c14c7ebe155444feb"
+  integrity sha512-/YV664D7yeU8cQDrEFZTBJQYJVHcCBS1KF5SvpxBdrLlSxC1Y/UYFZ63sg5EvsKa4ttmyVtWJ6esDn0oiShwiw==
   dependencies:
-    "@typescript-eslint/project-service" "8.74.0"
-    "@typescript-eslint/tsconfig-utils" "8.74.0"
-    "@typescript-eslint/types" "8.74.0"
-    "@typescript-eslint/visitor-keys" "8.74.0"
+    "@typescript-eslint/project-service" "8.75.0"
+    "@typescript-eslint/tsconfig-utils" "8.75.0"
+    "@typescript-eslint/types" "8.75.0"
+    "@typescript-eslint/visitor-keys" "8.75.0"
     debug "^4.4.3"
     minimatch "^11.0.1"
     semver "^7.7.3"
     tinyglobby "^0.2.15"
     ts-api-utils "^2.5.0"
 
-"@typescript-eslint/utils@8.74.0":
-  version "8.74.0"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/utils/-/utils-8.74.0.tgz#1702ab33b301e81530607b538b7358cb71007295"
-  integrity sha512-IpWXPxXXomzxyTcvjhZJexgdvtTR1TooLAPpuxzaGqQ8BHll1lf4Ysp/BTE/l0U5TJ+x1j7B4bEM8pLRrvY+XA==
+"@typescript-eslint/utils@8.75.0":
+  version "8.75.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/utils/-/utils-8.75.0.tgz#32d00dcea90d5ca6929916e4752169e543f3f04b"
+  integrity sha512-VEYPv7w9qaqhXWmrueSMdKvlMUyPKYzXuIaJNQsns/l/fcS/2mZ3RmL1RyW9fnO3Q+odgu7SF/Qv1idQigaAlQ==
   dependencies:
     "@eslint-community/eslint-utils" "^4.9.1"
-    "@typescript-eslint/scope-manager" "8.74.0"
-    "@typescript-eslint/types" "8.74.0"
-    "@typescript-eslint/typescript-estree" "8.74.0"
+    "@typescript-eslint/scope-manager" "8.75.0"
+    "@typescript-eslint/types" "8.75.0"
+    "@typescript-eslint/typescript-estree" "8.75.0"
 
 "@typescript-eslint/utils@^8.0.0":
   version "8.73.0"
@@ -2193,12 +2157,12 @@
     "@typescript-eslint/types" "8.73.0"
     eslint-visitor-keys "^5.0.0"
 
-"@typescript-eslint/visitor-keys@8.74.0":
-  version "8.74.0"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/visitor-keys/-/visitor-keys-8.74.0.tgz#6a0821eb6b9a8f101ac3ed769610d524716b1b90"
-  integrity sha512-XSZmOtMUbWCBIM+2BK134FyMFxmll1mW2mPLk/PSwYQYzGIPMgJAqL929U4qXVizLv7Xq5b7r41/o7Ombuwk0g==
+"@typescript-eslint/visitor-keys@8.75.0":
+  version "8.75.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/visitor-keys/-/visitor-keys-8.75.0.tgz#cfac9f8fd7fb9fff65249d2ef4cf5df9082047d2"
+  integrity sha512-uuz/zMKujKQzgU4k5ehS/H85l1tWgRq6W4Lk2YsQqPeNwM4YuiP1ri/jlhow3UZvGOdbVuphzKLojMml5YTEJQ==
   dependencies:
-    "@typescript-eslint/types" "8.74.0"
+    "@typescript-eslint/types" "8.75.0"
     eslint-visitor-keys "^5.0.0"
 
 "@ucast/core@^1.0.0", "@ucast/core@^1.4.1", "@ucast/core@^1.6.1":
@@ -2324,18 +2288,18 @@ algoliasearch@5.48.1:
     "@algolia/requester-fetch" "5.48.1"
     "@algolia/requester-node-http" "5.48.1"
 
-angular-eslint@^21.4.0:
-  version "21.4.0"
-  resolved "https://registry.yarnpkg.com/angular-eslint/-/angular-eslint-21.4.0.tgz#03e668b02377b565d472c0733e0b08e937e96218"
-  integrity sha512-LH7bWmtJvsubzwPoztnl1pWgI5X0VrfGTUITGSYcwn2J+SXuN/avzrKrxJmhUiIrNvLtfV+18GG6xZS1IGZdKg==
+angular-eslint@^22.0.0:
+  version "22.8.0"
+  resolved "https://registry.yarnpkg.com/angular-eslint/-/angular-eslint-22.8.0.tgz#429e1a0a60fa16976659ed632fd26f359af07340"
+  integrity sha512-9dgIJ/NZ2zgF+IW1Ux3AFXlk0q2Fib8WbZP3wbIJdnrpqtmgaMR6S4VMu2rAsdyAhawHwv9f6bUnZdVeze9fJA==
   dependencies:
-    "@angular-devkit/core" ">= 21.0.0 < 22.0.0"
-    "@angular-devkit/schematics" ">= 21.0.0 < 22.0.0"
-    "@angular-eslint/builder" "21.4.0"
-    "@angular-eslint/eslint-plugin" "21.4.0"
-    "@angular-eslint/eslint-plugin-template" "21.4.0"
-    "@angular-eslint/schematics" "21.4.0"
-    "@angular-eslint/template-parser" "21.4.0"
+    "@angular-devkit/core" ">= 22.0.0 < 23.0.0"
+    "@angular-devkit/schematics" ">= 22.0.0 < 23.0.0"
+    "@angular-eslint/builder" "22.8.0"
+    "@angular-eslint/eslint-plugin" "22.8.0"
+    "@angular-eslint/eslint-plugin-template" "22.8.0"
+    "@angular-eslint/schematics" "22.8.0"
+    "@angular-eslint/template-parser" "22.8.0"
     "@typescript-eslint/types" "^8.0.0"
     "@typescript-eslint/utils" "^8.0.0"
 
@@ -2423,7 +2387,14 @@ boolbase@^1.0.0:
   resolved "https://registry.yarnpkg.com/boolbase/-/boolbase-1.0.0.tgz#68dff5fbe60c51eb37725ea9e3ed310dcc1e776e"
   integrity sha512-JZOSA7Mo9sNGB8+UjSgzdLtokWAky1zbztM3WRLCbZ70/3cTANmQmOdR7y2g+J0e2WXywy1yS468tY+IruqEww==
 
-brace-expansion@^5.0.12, brace-expansion@^5.0.8:
+brace-expansion@^5.0.12:
+  version "5.1.4"
+  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-5.1.4.tgz#cc914f4877f487e9bcb5c758fc5c6ac53e2bb322"
+  integrity sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==
+  dependencies:
+    balanced-match "^4.0.2"
+
+brace-expansion@^5.0.8:
   version "5.1.2"
   resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-5.1.2.tgz#00a21136b1c780e3c7050614fd1cc78f0df2c093"
   integrity sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw==
@@ -2644,19 +2615,10 @@ cors@^2.8.5:
     object-assign "^4"
     vary "^1"
 
-cross-spawn@^7.0.5:
+cross-spawn@^7.0.5, cross-spawn@^7.0.6:
   version "7.1.2"
   resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-7.1.2.tgz#3e2739b30512a074fd9d40681f087ec1dc961f43"
   integrity sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==
-  dependencies:
-    path-key "^3.1.0"
-    shebang-command "^2.0.0"
-    which "^2.0.1"
-
-cross-spawn@^7.0.6:
-  version "7.0.6"
-  resolved "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz"
-  integrity sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==
   dependencies:
     path-key "^3.1.0"
     shebang-command "^2.0.0"
@@ -2924,13 +2886,13 @@ eslint-visitor-keys@^5.0.0, eslint-visitor-keys@^5.0.1:
   integrity sha512-tD40eHxA35h0PEIZNeIjkHoDR4YjjJp34biM0mDvplBe//mB+IHCqHDGV7pxF+7MklTvighcCPPZC7ynWyjdTA==
 
 eslint@^10.0.0:
-  version "10.15.0"
-  resolved "https://registry.yarnpkg.com/eslint/-/eslint-10.15.0.tgz#dd29a7f78bc47cb7107a40acd3350f19c9089435"
-  integrity sha512-+5Wg4p+ze3sG1WErYgUO/3H1IQIfFBymVUA0Fo/XTeBOLS6UQIUekpSJ8sdRkn7O7wjh84b55w/roqavH2aScg==
+  version "10.16.0"
+  resolved "https://registry.yarnpkg.com/eslint/-/eslint-10.16.0.tgz#2e0ea3be9faded0cba3862057513d9da2a12d1f8"
+  integrity sha512-Xu3PRLG/wCaZWZ20gkExUcNqL2mWWsXTR+Lln3Sof4Y9WuA678fH9hrlQ8B6UNwbTnsKdDdBYOd2jxtycXVTGQ==
   dependencies:
     "@eslint-community/eslint-utils" "^4.8.0"
     "@eslint-community/regexpp" "^4.12.2"
-    "@eslint/config-array" "^0.23.6"
+    "@eslint/config-array" "^0.23.7"
     "@eslint/config-helpers" "^0.7.0"
     "@eslint/core" "^1.2.1"
     "@eslint/plugin-kit" "^0.7.3"
@@ -3153,9 +3115,9 @@ flat-cache@^6.1.23:
     hookified "^1.15.0"
 
 flatted@^3.4.2:
-  version "3.4.4"
-  resolved "https://registry.yarnpkg.com/flatted/-/flatted-3.4.4.tgz#aeeca2a506303f0cee61c59e6c9f2a88d2f29fc6"
-  integrity sha512-5+ybhBZANEJxaH3X5evAFatUxLfEHSr7n6kYJ+1Qd0mUqr4eu9gIf6GDbWHf8RJijHrjjO8G+la14SlL2SeS1Q==
+  version "3.6.1"
+  resolved "https://registry.yarnpkg.com/flatted/-/flatted-3.6.1.tgz#ee935c1865840ea810fc388bae8d16240d847c7d"
+  integrity sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==
 
 forwarded@0.2.0:
   version "0.2.0"
@@ -3358,10 +3320,10 @@ ignore-walk@^8.0.0:
   dependencies:
     minimatch "^10.0.3"
 
-ignore@7.0.5:
-  version "7.0.5"
-  resolved "https://registry.yarnpkg.com/ignore/-/ignore-7.0.5.tgz#4cb5f6cd7d4c7ab0365738c7aea888baa6d7efd9"
-  integrity sha512-Hs59xBNfUIunMFgWAbGX5cq6893IbWg4KnrjbYwX3tx0ztorVgTDA6B2sxf8ejHJ4wz8BqGUMYlnzNBer5NvGg==
+ignore@7.0.14:
+  version "7.0.14"
+  resolved "https://registry.yarnpkg.com/ignore/-/ignore-7.0.14.tgz#a52b081dfb4d77e947e04d5f9e320b16f1873959"
+  integrity sha512-wCBiZ77u1tuWde6G/nfOtLaCTYcFDU5yCzARzK10y+rLhzYoL7a7yEemcopcc2Mzow7gZOIjnV2ym1NYmdiJOQ==
 
 ignore@^5.2.0:
   version "5.3.2"
@@ -3698,17 +3660,17 @@ minimatch@^10.0.3, minimatch@^10.1.1, minimatch@^10.2.2:
     brace-expansion "^5.0.8"
 
 minimatch@^11.0.1:
-  version "11.0.10"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.10.tgz#082ab490cc2f93849ecd04eed8175060fdd7c5c8"
-  integrity sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==
+  version "11.0.11"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.11.tgz#4fd14693ea2b301972b21eef21b489af4cedd5ff"
+  integrity sha512-GGZfWn3zoRfFgA8C/jQuw2NYC9NRF8T9NpQARab2t1QDZg5zTnfOMtq/1RzIVv0/L5AAdtEZOguGVfQYCws6bQ==
   dependencies:
     "@isaacs/nonrecursive-glob-match" "^1.1.0"
     brace-expansion "^5.0.12"
 
 minimatch@^11.0.5:
-  version "11.0.9"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.9.tgz#00d0088671fa0d872ba1e2578f5abf3be0fe878e"
-  integrity sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==
+  version "11.0.11"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.11.tgz#4fd14693ea2b301972b21eef21b489af4cedd5ff"
+  integrity sha512-GGZfWn3zoRfFgA8C/jQuw2NYC9NRF8T9NpQARab2t1QDZg5zTnfOMtq/1RzIVv0/L5AAdtEZOguGVfQYCws6bQ==
   dependencies:
     "@isaacs/nonrecursive-glob-match" "^1.1.0"
     brace-expansion "^5.0.12"
@@ -4437,15 +4399,15 @@ semver@7.7.4:
   resolved "https://registry.yarnpkg.com/semver/-/semver-7.7.4.tgz#28464e36060e991fa7a11d0279d2d3f3b57a7e8a"
   integrity sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==
 
+semver@7.8.6, semver@^7.0.0, semver@^7.1.1, semver@^7.3.5, semver@^7.5.3, semver@^7.5.4, semver@^7.7.3:
+  version "7.8.6"
+  resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.6.tgz#67c0cda133a3ceb6f70b803e67625bf969000424"
+  integrity sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
+
 semver@^6.3.1:
   version "6.3.2"
   resolved "https://registry.yarnpkg.com/semver/-/semver-6.3.2.tgz#f50413fbe5a686c6379385b2e8789b61c124a3c7"
   integrity sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==
-
-semver@^7.0.0, semver@^7.1.1, semver@^7.3.5, semver@^7.5.3, semver@^7.5.4, semver@^7.7.3:
-  version "7.8.6"
-  resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.6.tgz#67c0cda133a3ceb6f70b803e67625bf969000424"
-  integrity sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
 
 send@^1.1.0, send@^1.2.0:
   version "1.2.1"
@@ -4777,14 +4739,14 @@ type-is@^2.1.0:
     mime-types "^3.0.0"
 
 typescript-eslint@^8.73.0:
-  version "8.74.0"
-  resolved "https://registry.yarnpkg.com/typescript-eslint/-/typescript-eslint-8.74.0.tgz#6ce1c8ac425ff21def8f3d3c4aceb030bf7e7af0"
-  integrity sha512-OsWQlsedt1ZpZXfZZMNK3m4SoQONFFcy4h/uRznsCeRfVuEic3gh4KGUs2pJJ5o0Jj0Jr7keUHQGN1Ns9aDw7Q==
+  version "8.75.0"
+  resolved "https://registry.yarnpkg.com/typescript-eslint/-/typescript-eslint-8.75.0.tgz#e4400528636b9e462427e248633e77af3999e184"
+  integrity sha512-78XFXqlBBqxVTIeaGGx4bRah1MR7c+QOofHwMYbb7stqu81k1ZN05e9/jF6LocJO79iYbh8omJieVyybXbYmzQ==
   dependencies:
-    "@typescript-eslint/eslint-plugin" "8.74.0"
-    "@typescript-eslint/parser" "8.74.0"
-    "@typescript-eslint/typescript-estree" "8.74.0"
-    "@typescript-eslint/utils" "8.74.0"
+    "@typescript-eslint/eslint-plugin" "8.75.0"
+    "@typescript-eslint/parser" "8.75.0"
+    "@typescript-eslint/typescript-estree" "8.75.0"
+    "@typescript-eslint/utils" "8.75.0"
 
 typescript@6.0.3:
   version "6.0.3"
