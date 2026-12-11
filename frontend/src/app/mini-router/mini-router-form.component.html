@@ -40,6 +40,41 @@
         Entre {{ minNumber }} et {{ maxNumber }}. Les IP et MAC en sont
         déduites.
       </p>
+      @if (takenNumberMac; as mac) {
+        <p class="help is-danger" i18n="@@mini-router.form.number.taken">
+          Numéro déjà pris par {{ mac }}.
+        </p>
+      }
+      @if (takenBy) {
+        <div class="mt-2">
+          @if (firstFree; as first) {
+            <button
+              type="button"
+              class="button is-small is-link is-light mr-2"
+              (click)="useNumber(first)"
+              i18n="@@mini-router.form.number.use-first-free">
+              Utiliser {{ first }} (premier libre)
+            </button>
+            <span class="help is-inline" i18n="@@mini-router.form.number.free"
+              >Libres :</span
+            >
+            @for (range of freeRanges; track range[0]; let last = $last) {
+              <a
+                class="help is-inline is-family-monospace"
+                (click)="useNumber(range[0])"
+                >{{ range[0]
+                }}{{ range[1] !== range[0] ? "–" + range[1] : "" }}</a
+              >{{ last ? "" : ", " }}
+            }
+          } @else {
+            <p
+              class="help is-warning"
+              i18n="@@mini-router.form.number.none-free">
+              Aucun numéro libre.
+            </p>
+          }
+        </div>
+      }
       @if (preview; as addresses) {
         <div class="box is-shadowless mt-3 mb-0">
           <app-mini-router-addresses [addresses]="addresses" />

@@ -111,6 +111,12 @@ class TestSearch:
         assert loaned["macAccept"] == "00:00:36:00:01:15"
         assert loaned["macDeny"] == "36:36:36:00:01:15"
 
+    def test_ordered_by_number(self, client):
+        r = client.post(base_url, json=new_mini_router(number=10), headers=TEST_HEADERS)
+        assert r.status_code == 201
+        r = client.get(base_url, headers=TEST_HEADERS)
+        assert [m["number"] for m in r.json()] == [10, 115, None]
+
     @pytest.mark.parametrize(
         ("query", "expected_id"), [("loaned=true", 1), ("loaned=false", 2), ("overdue=true", 1), ("overdue=false", 2)]
     )
@@ -159,6 +165,7 @@ class TestCrud:
         [
             new_mini_router(hardwareMac="nope"),
             new_mini_router(number=0),
+            new_mini_router(number=1),
             new_mini_router(number=255),
             new_mini_router(model="other"),
         ],
@@ -178,6 +185,15 @@ class TestCrud:
         assert r.status_code == 200
         assert r.json()["comment"] == "ok"
         assert r.json().get("ipWireguard") is None
+
+    def test_reserved_number_kept_by_old_mini_router(self, client):
+        body = new_mini_router(hardwareMac="94:83:C4:1E:D8:31", number=1)
+        r = client.put(f"{base_url}/2", json=body, headers=TEST_HEADERS)
+        assert r.status_code == 200
+        assert r.json()["number"] == 1
+        assert client.get(f"{base_url}/2", headers=TEST_HEADERS).status_code == 200
+        assert [m["number"] for m in client.get(base_url, headers=TEST_HEADERS).json()] == [1, 115]
+        assert client.delete(f"{base_url}/2", headers=TEST_HEADERS).status_code == 204
 
     def test_update_duplicate(self, client):
         body = new_mini_router(hardwareMac="94:83:C4:1C:01:6E")

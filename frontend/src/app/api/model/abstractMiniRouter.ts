@@ -22,7 +22,7 @@ export interface AbstractMiniRouter {
      */
     hardwareMac?: string;
     /**
-     * The MiNET number of the mini-router, from which its addresses are derived
+     * The MiNET number of the mini-router, from which its addresses are derived (1 is the router, rezoroutix)
      */
     number?: number | null;
     /**

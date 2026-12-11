@@ -4121,7 +4121,7 @@ components:
           example: 94:83:C4:1C:01:6E
           type: string
         number:
-          description: The MiNET number of the mini-router, from which its addresses are derived
+          description: "The MiNET number of the mini-router, from which its addresses are derived (1 is the router, rezoroutix: refused when creating)"
           example: 115
           minimum: 1
           maximum: 254

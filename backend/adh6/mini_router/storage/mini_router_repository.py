@@ -85,7 +85,12 @@ class MiniRouterSQLRepository(MiniRouterRepository):
 
         count = await count_rows(self.session, stmt)
 
-        stmt = stmt.order_by(SQLMiniRouter.id.asc()).offset(offset).limit(limit)
+        # By number, like the IP addresses; the ones without a number come last
+        stmt = (
+            stmt.order_by(SQLMiniRouter.number.is_(None), SQLMiniRouter.number.asc(), SQLMiniRouter.id.asc())
+            .offset(offset)
+            .limit(limit)
+        )
         mini_routers = list((await self.session.execute(stmt)).scalars().all())
         return await self._map_mini_routers(mini_routers), count
 
