@@ -11,6 +11,7 @@ from adh6.exceptions import (
     MiniRouterDeletionBlocked,
     MiniRouterLoanNotFoundError,
     MiniRouterNotFoundError,
+    MiniRouterNumberReserved,
     PaymentMethodNotFoundError,
     UpdateImpossible,
 )
@@ -21,6 +22,7 @@ from adh6.treasury.interfaces import PaymentMethodRepository
 from .interfaces import MiniRouterRepository
 
 DEPOSIT_HELD = "held"
+RESERVED_NUMBER = 1
 
 
 def normalize_mac(value: str) -> str:
@@ -70,6 +72,8 @@ class MiniRouterManager:
 
     @log_call
     async def create(self, mini_router: MiniRouter) -> MiniRouter:
+        if mini_router.number == RESERVED_NUMBER:
+            raise MiniRouterNumberReserved(RESERVED_NUMBER)
         await self._validate(mini_router)
         return await self.mini_router_repository.create(mini_router)
 

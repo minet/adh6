@@ -18,7 +18,7 @@ import {finalize} from "rxjs/operators";
 import {MiniRouter, MiniRouterService} from "../api";
 import {NotificationService} from "../notification.service";
 import {detailOf} from "../shared/http-error";
-import {addressesOf, MAX_NUMBER, MIN_NUMBER} from "./addresses";
+import {addressesOf, MAX_NUMBER, MIN_NEW_NUMBER, MIN_NUMBER} from "./addresses";
 import {CONFIG_STATE_LABELS, MODEL_LABELS} from "./labels";
 import {MiniRouterAddressesComponent} from "./mini-router-addresses.component";
 
@@ -27,10 +27,10 @@ const MAC_PATTERN = /^([0-9A-Fa-f]{2}[:-]){5}[0-9A-Fa-f]{2}$/;
 // More than the 254 numbers, to load the whole fleet at once
 const FLEET_LIMIT = 1000;
 
-/** Free numbers grouped into ranges, e.g. [[1, 66], [68, 109]]. */
+/** Free numbers grouped into ranges, e.g. [[2, 66], [68, 109]]. */
 function freeRanges(taken: Set<number>): [number, number][] {
   const ranges: [number, number][] = [];
-  for (let n = MIN_NUMBER; n <= MAX_NUMBER; n++) {
+  for (let n = MIN_NEW_NUMBER; n <= MAX_NUMBER; n++) {
     if (taken.has(n)) continue;
     const last = ranges[ranges.length - 1];
     if (last && last[1] === n - 1) last[1] = n;
@@ -51,16 +51,14 @@ export class MiniRouterFormComponent implements OnInit, OnChanges {
 
   readonly models = Object.entries(MODEL_LABELS);
   readonly configStates = Object.entries(CONFIG_STATE_LABELS);
+  /** 1 is only kept by mini-routers created before it was reserved. */
+  minNumber = MIN_NEW_NUMBER;
   readonly form = new FormGroup({
     hardwareMac: new FormControl("", {
       nonNullable: true,
       validators: [Validators.required, Validators.pattern(MAC_PATTERN)],
     }),
-    number: new FormControl<number | null>(null, [
-      Validators.min(MIN_NUMBER),
-      Validators.max(MAX_NUMBER),
-      Validators.pattern(/^\d+$/),
-    ]),
+    number: new FormControl<number | null>(null, this.numberValidators()),
     model: new FormControl<MiniRouter.ModelEnum>("beryl_giga", {
       nonNullable: true,
     }),
@@ -69,7 +67,6 @@ export class MiniRouterFormComponent implements OnInit, OnChanges {
     }),
     comment: new FormControl("", {nonNullable: true}),
   });
-  readonly minNumber = MIN_NUMBER;
   readonly maxNumber = MAX_NUMBER;
   submitting = false;
   /** Number -> factory MAC of the other mini-routers, once loaded. */
@@ -123,8 +120,19 @@ export class MiniRouterFormComponent implements OnInit, OnChanges {
     this.form.controls.number.markAsDirty();
   }
 
+  private numberValidators() {
+    return [
+      Validators.min(this.minNumber),
+      Validators.max(MAX_NUMBER),
+      Validators.pattern(/^\d+$/),
+    ];
+  }
+
   ngOnChanges(): void {
     if (this.takenBy) this.computeTakenNumbers();
+    this.minNumber = this.miniRouter?.id != null ? MIN_NUMBER : MIN_NEW_NUMBER;
+    this.form.controls.number.setValidators(this.numberValidators());
+    this.form.controls.number.updateValueAndValidity();
     if (this.miniRouter) {
       this.form.reset({
         hardwareMac: this.miniRouter.hardwareMac,

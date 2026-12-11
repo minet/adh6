@@ -36,6 +36,11 @@ class InvalidMACAddress(ValidationError):
         super().__init__(f'"{v}" is not a valid MAC address')
 
 
+class MiniRouterNumberReserved(ValidationError):
+    def __init__(self, number: int):
+        super().__init__(f"mini_router number {number} is reserved for the router, rezoroutix")
+
+
 class InvalidLoanDates(ValidationError):
     def __init__(self):
         super().__init__("returnedAt cannot be before startedAt")
