@@ -4,6 +4,7 @@ import {
   inject,
   Input,
   OnChanges,
+  OnInit,
   Output,
 } from "@angular/core";
 import {HttpErrorResponse} from "@angular/common/http";
@@ -23,13 +24,28 @@ import {MiniRouterAddressesComponent} from "./mini-router-addresses.component";
 
 const MAC_PATTERN = /^([0-9A-Fa-f]{2}[:-]){5}[0-9A-Fa-f]{2}$/;
 
+// More than the 254 numbers, to load the whole fleet at once
+const FLEET_LIMIT = 1000;
+
+/** Free numbers grouped into ranges, e.g. [[1, 66], [68, 109]]. */
+function freeRanges(taken: Set<number>): [number, number][] {
+  const ranges: [number, number][] = [];
+  for (let n = MIN_NUMBER; n <= MAX_NUMBER; n++) {
+    if (taken.has(n)) continue;
+    const last = ranges[ranges.length - 1];
+    if (last && last[1] === n - 1) last[1] = n;
+    else ranges.push([n, n]);
+  }
+  return ranges;
+}
+
 /** Creates a mini-router, or updates it when one is given. */
 @Component({
   selector: "app-mini-router-form",
   imports: [ReactiveFormsModule, MiniRouterAddressesComponent],
   templateUrl: "./mini-router-form.component.html",
 })
-export class MiniRouterFormComponent implements OnChanges {
+export class MiniRouterFormComponent implements OnInit, OnChanges {
   @Input() miniRouter?: MiniRouter;
   @Output() saved = new EventEmitter<MiniRouter>();
 
@@ -56,6 +72,20 @@ export class MiniRouterFormComponent implements OnChanges {
   readonly minNumber = MIN_NUMBER;
   readonly maxNumber = MAX_NUMBER;
   submitting = false;
+  /** Number -> factory MAC of the other mini-routers, once loaded. */
+  takenBy: Map<number, string> | null = null;
+  freeRanges: [number, number][] = [];
+  private fleet: MiniRouter[] = [];
+
+  get firstFree(): number | null {
+    return this.freeRanges[0]?.[0] ?? null;
+  }
+
+  /** Factory MAC of the other mini-router using the typed number. */
+  get takenNumberMac(): string | null {
+    const number = this.form.controls.number.value;
+    return number != null ? (this.takenBy?.get(number) ?? null) : null;
+  }
 
   get preview() {
     const number = this.form.controls.number;
@@ -67,7 +97,34 @@ export class MiniRouterFormComponent implements OnChanges {
   private readonly miniRouterService = inject(MiniRouterService);
   private readonly notificationService = inject(NotificationService);
 
+  ngOnInit(): void {
+    this.miniRouterService.miniRouterGet(FLEET_LIMIT).subscribe({
+      next: (miniRouters) => {
+        this.fleet = miniRouters;
+        this.computeTakenNumbers();
+      },
+      // Only a help: the backend still refuses a taken number
+      error: () => (this.takenBy = null),
+    });
+  }
+
+  /** The edited mini-router does not take its own number. */
+  private computeTakenNumbers(): void {
+    this.takenBy = new Map(
+      this.fleet
+        .filter((m) => m.number != null && m.id !== this.miniRouter?.id)
+        .map((m) => [m.number!, m.hardwareMac]),
+    );
+    this.freeRanges = freeRanges(new Set(this.takenBy.keys()));
+  }
+
+  useNumber(number: number): void {
+    this.form.controls.number.setValue(number);
+    this.form.controls.number.markAsDirty();
+  }
+
   ngOnChanges(): void {
+    if (this.takenBy) this.computeTakenNumbers();
     if (this.miniRouter) {
       this.form.reset({
         hardwareMac: this.miniRouter.hardwareMac,

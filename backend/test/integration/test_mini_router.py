@@ -111,6 +111,12 @@ class TestSearch:
         assert loaned["macAccept"] == "00:00:36:00:01:15"
         assert loaned["macDeny"] == "36:36:36:00:01:15"
 
+    def test_ordered_by_number(self, client):
+        r = client.post(base_url, json=new_mini_router(number=10), headers=TEST_HEADERS)
+        assert r.status_code == 201
+        r = client.get(base_url, headers=TEST_HEADERS)
+        assert [m["number"] for m in r.json()] == [10, 115, None]
+
     @pytest.mark.parametrize(
         ("query", "expected_id"), [("loaned=true", 1), ("loaned=false", 2), ("overdue=true", 1), ("overdue=false", 2)]
     )

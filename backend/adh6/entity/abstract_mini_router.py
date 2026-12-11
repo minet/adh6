@@ -33,7 +33,7 @@ class AbstractMiniRouter(BaseModel):
     """ # noqa: E501
     id: Optional[StrictInt] = Field(default=None, description="The unique identifier of this mini-router")
     hardware_mac: Optional[StrictStr] = Field(default=None, description="The factory MAC address of the mini-router", alias="hardwareMac")
-    number: Optional[Annotated[int, Field(le=254, strict=True, ge=1)]] = Field(default=None, description="The MiNET number of the mini-router, from which its addresses are derived")
+    number: Optional[Annotated[int, Field(le=254, strict=True, ge=2)]] = Field(default=None, description="The MiNET number of the mini-router, from which its addresses are derived (1 is the router, rezoroutix)")
     ip_wireguard: Optional[StrictStr] = Field(default=None, description="The WireGuard IPv4 address (10.31.0.N)", alias="ipWireguard")
     ip_vlan31: Optional[StrictStr] = Field(default=None, description="The IPv4 address on VLAN 31 (172.30.0.N)", alias="ipVlan31")
     mac_accept: Optional[StrictStr] = Field(default=None, description="The accepted MAC address (00:00:36:00:0X:YZ, where XYZ is the number on 3 digits)", alias="macAccept")

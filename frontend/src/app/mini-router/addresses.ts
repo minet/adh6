@@ -5,7 +5,8 @@ export type MiniRouterAddresses = Pick<
   "ipWireguard" | "ipVlan31" | "macAccept" | "macDeny"
 >;
 
-export const MIN_NUMBER = 1;
+// 1 is the router, rezoroutix
+export const MIN_NUMBER = 2;
 export const MAX_NUMBER = 254;
 
 /** Same derivation as the backend, to preview the addresses while typing. */
