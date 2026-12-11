@@ -37,7 +37,12 @@
             "polyfills": ["zone.js", "@angular/localize/init"],
             "tsConfig": "src/tsconfig.app.json",
             "assets": ["src/favicon.ico", "src/assets"],
-            "styles": ["src/styles.scss"],
+            "styles": [
+              "node_modules/@fontsource-variable/inter/wght.css",
+              "node_modules/@fontsource/jetbrains-mono/400.css",
+              "node_modules/@fontsource/jetbrains-mono/500.css",
+              "src/styles.scss"
+            ],
             "inlineStyleLanguage": "scss",
             "scripts": [],
             "browser": "src/main.ts"
@@ -45,7 +50,11 @@
           "configurations": {
             "development": {
               "localize": ["fr", "en"],
-              "optimization": true,
+              "optimization": {
+                "scripts": true,
+                "styles": true,
+                "fonts": false
+              },
               "outputHashing": "all",
               "namedChunks": true,
               "sourceMap": {
@@ -80,7 +89,7 @@
               "optimization": {
                 "scripts": true,
                 "styles": {"minify": true, "inlineCritical": false},
-                "fonts": true
+                "fonts": false
               },
               "outputHashing": "all",
               "namedChunks": true,
