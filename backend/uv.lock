@@ -97,10 +97,10 @@ requires-dist = [
     { name = "pyasn1", specifier = "<0.6.6" },
     { name = "pydantic", specifier = ">=2.12.5" },
     { name = "pydantic-settings", specifier = ">=2.13.1" },
-    { name = "pysnmp", specifier = "==7.1.36" },
+    { name = "pysnmp", specifier = "==7.1.38" },
     { name = "pytest-asyncio", specifier = ">=0.23.8" },
     { name = "python-dateutil" },
-    { name = "rpds-py", specifier = "<2026.9.2" },
+    { name = "rpds-py", specifier = "<2026.12.3" },
     { name = "sqlalchemy", extras = ["asyncio"] },
     { name = "tzdata", specifier = ">=2025.2" },
     { name = "uvicorn", marker = "extra == 'gunicorn'" },
@@ -1182,14 +1182,14 @@ wheels = [
 
 [[package]]
 name = "pysnmp"
-version = "7.1.36"
+version = "7.1.38"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyasn1" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e4/98/07ca81a86cf5b517bfbe904cbc8a8c650eac0dcc8b81aae3df7b51ab3ea1/pysnmp-7.1.36.tar.gz", hash = "sha256:bedc8eda5b92ab46e179d19333d86417e8d8b64992a00462fcc88426dd213965", size = 271277, upload-time = "2026-12-11T19:08:28.459Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1b/8b/87c4266f57f6c1ab2d6e8ba76933bfa7eedd86dcaf2f4d27bfbda44c9b7c/pysnmp-7.1.38.tar.gz", hash = "sha256:ff70ec2f264bf267607cb041b548d1f9fa5f762a2192f73fa7dac00ddab9c081", size = 286430, upload-time = "2026-12-18T06:39:57.779Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/61/6d/f3829a54e86ea7283597677f084eadf916b629903d6d8af58431636454a0/pysnmp-7.1.36-py3-none-any.whl", hash = "sha256:bcb673cc05393af9aa0ddab2db44c725e56c724db40b7d61b137b08b7934aee8", size = 358092, upload-time = "2026-12-11T19:08:27.111Z" },
+    { url = "https://files.pythonhosted.org/packages/c7/aa/19e46d59a7b6482e94d4e6ce4994e740263b66fed1ac555d84d7cd7114da/pysnmp-7.1.38-py3-none-any.whl", hash = "sha256:215a8351169ece2b45f26f9d46e6c91f54bcc3ff4b498e9e11c745d95e0b0d5e", size = 373660, upload-time = "2026-12-18T06:39:56.316Z" },
 ]
 
 [[package]]
